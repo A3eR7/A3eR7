@@ -39,7 +39,11 @@ def get_repositories():
             f"users/{USERNAME}/repos?per_page=100&page={page}"
         )
 
-        repositories.extend(batch)
+        repositories.extend(
+            repo for repo in batch
+            if repo.get("private") is False
+            and repo.get("visibility") == "public"
+        )
 
         if len(batch) < 100:
             break

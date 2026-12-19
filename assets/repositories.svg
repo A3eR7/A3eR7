@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="900" height="560"
-     viewBox="0 0 900 560">
+     width="900" height="216"
+     viewBox="0 0 900 216">
 
   <title>Obsidian Repository Intelligence</title>
 
@@ -80,7 +80,7 @@
   </defs>
 
   <rect x="1" y="1"
-        width="898" height="558"
+        width="898" height="214"
         rx="12"
         fill="url(#background)"
         stroke="#58358a"/>
@@ -95,281 +95,30 @@
 
   <text x="876" y="30"
         text-anchor="end" class="metadata">
-    03 REPOSITORIES
+    00 REPOSITORIES
   </text>
 
   <text x="876" y="48"
         text-anchor="end" class="footer">
-    3 STARS // 0 FORKS
+    0 STARS // 0 FORKS
   </text>
 
 
-    <g transform="translate(24 68)">
+        <text x="450" y="125"
+              text-anchor="middle"
+              class="description">
+          NO ELIGIBLE PUBLIC REPOSITORIES
+        </text>
 
-      <rect width="852" height="140" rx="8"
-            fill="#15111f" stroke="#38264e"/>
 
-      <rect x="0" y="12" width="2" height="116"
-            rx="1" fill="#a855f7"/>
-
-      <text x="24" y="22" class="index">
-        REPOSITORY // 01
-      </text>
-
-      <g transform="translate(24 30)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.5">
-
-        <rect width="17" height="19" rx="2"/>
-        <path d="M4 0V19 M7 5H13 M7 9H13"/>
-
-      </g>
-
-      <text x="52" y="44" class="repository">
-        OptiFile
-      </text>
-
-      <circle cx="831" cy="17" r="2.5"
-              fill="#c084fc" filter="url(#glow)">
-
-        <animate attributeName="opacity"
-                 values="0.2;1;0.2"
-                 dur="3s"
-                 repeatCount="indefinite"/>
-
-      </circle>
-
-      <text x="24" y="64" class="description">OptiFile is a Python script designed to compress files efficiently. It helps</text>
-<text x="24" y="81" class="description">reduce file sizes,...</text>
-
-      <path d="M24 96H828"
-            stroke="#38264e"/>
-
-      <circle cx="30" cy="117" r="5"
-              fill="#3572A5"/>
-
-      <text x="44" y="121" class="metadata">
-        Python
-      </text>
-
-      <g transform="translate(292 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <path d="M8 0L10 5L16 6L12 10
-                 L13 16L8 13L3 16L4 10
-                 L0 6L6 5Z"/>
-
-      </g>
-
-      <text x="316" y="121" class="metadata">
-        1 STARS
-      </text>
-
-      <g transform="translate(432 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <circle cx="3" cy="3" r="3"/>
-        <circle cx="15" cy="3" r="3"/>
-        <circle cx="9" cy="15" r="3"/>
-        <path d="M3 6V8L9 12 M15 6V8L9 12"/>
-
-      </g>
-
-      <text x="456" y="121" class="metadata">
-        0 FORKS
-      </text>
-
-      <text x="828" y="121"
-            text-anchor="end"
-            class="metadata">
-        UPDATED // 2026-04-13
-      </text>
-
-    </g>
-
-
-    <g transform="translate(24 220)">
-
-      <rect width="852" height="140" rx="8"
-            fill="#15111f" stroke="#38264e"/>
-
-      <rect x="0" y="12" width="2" height="116"
-            rx="1" fill="#a855f7"/>
-
-      <text x="24" y="22" class="index">
-        REPOSITORY // 02
-      </text>
-
-      <g transform="translate(24 30)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.5">
-
-        <rect width="17" height="19" rx="2"/>
-        <path d="M4 0V19 M7 5H13 M7 9H13"/>
-
-      </g>
-
-      <text x="52" y="44" class="repository">
-        WifiBandit
-      </text>
-
-      <circle cx="831" cy="17" r="2.5"
-              fill="#c084fc" filter="url(#glow)">
-
-        <animate attributeName="opacity"
-                 values="0.2;1;0.2"
-                 dur="3s"
-                 repeatCount="indefinite"/>
-
-      </circle>
-
-      <text x="24" y="64" class="description">WiFiBandit is a script designed to perform penetration testing on WiFi</text>
-<text x="24" y="81" class="description">networks in order to...</text>
-
-      <path d="M24 96H828"
-            stroke="#38264e"/>
-
-      <circle cx="30" cy="117" r="5"
-              fill="#89e051"/>
-
-      <text x="44" y="121" class="metadata">
-        Shell
-      </text>
-
-      <g transform="translate(292 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <path d="M8 0L10 5L16 6L12 10
-                 L13 16L8 13L3 16L4 10
-                 L0 6L6 5Z"/>
-
-      </g>
-
-      <text x="316" y="121" class="metadata">
-        1 STARS
-      </text>
-
-      <g transform="translate(432 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <circle cx="3" cy="3" r="3"/>
-        <circle cx="15" cy="3" r="3"/>
-        <circle cx="9" cy="15" r="3"/>
-        <path d="M3 6V8L9 12 M15 6V8L9 12"/>
-
-      </g>
-
-      <text x="456" y="121" class="metadata">
-        0 FORKS
-      </text>
-
-      <text x="828" y="121"
-            text-anchor="end"
-            class="metadata">
-        UPDATED // 2026-03-22
-      </text>
-
-    </g>
-
-
-    <g transform="translate(24 372)">
-
-      <rect width="852" height="140" rx="8"
-            fill="#15111f" stroke="#38264e"/>
-
-      <rect x="0" y="12" width="2" height="116"
-            rx="1" fill="#a855f7"/>
-
-      <text x="24" y="22" class="index">
-        REPOSITORY // 03
-      </text>
-
-      <g transform="translate(24 30)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.5">
-
-        <rect width="17" height="19" rx="2"/>
-        <path d="M4 0V19 M7 5H13 M7 9H13"/>
-
-      </g>
-
-      <text x="52" y="44" class="repository">
-        Zentinet
-      </text>
-
-      <circle cx="831" cy="17" r="2.5"
-              fill="#c084fc" filter="url(#glow)">
-
-        <animate attributeName="opacity"
-                 values="0.2;1;0.2"
-                 dur="3s"
-                 repeatCount="indefinite"/>
-
-      </circle>
-
-      <text x="24" y="64" class="description">Zentinet is an script for automated incident response, including IP blocking,</text>
-<text x="24" y="81" class="description">session management,...</text>
-
-      <path d="M24 96H828"
-            stroke="#38264e"/>
-
-      <circle cx="30" cy="117" r="5"
-              fill="#3572A5"/>
-
-      <text x="44" y="121" class="metadata">
-        Python
-      </text>
-
-      <g transform="translate(292 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <path d="M8 0L10 5L16 6L12 10
-                 L13 16L8 13L3 16L4 10
-                 L0 6L6 5Z"/>
-
-      </g>
-
-      <text x="316" y="121" class="metadata">
-        1 STARS
-      </text>
-
-      <g transform="translate(432 109)"
-         fill="none" stroke="#c084fc"
-         stroke-width="1.3">
-
-        <circle cx="3" cy="3" r="3"/>
-        <circle cx="15" cy="3" r="3"/>
-        <circle cx="9" cy="15" r="3"/>
-        <path d="M3 6V8L9 12 M15 6V8L9 12"/>
-
-      </g>
-
-      <text x="456" y="121" class="metadata">
-        0 FORKS
-      </text>
-
-      <text x="828" y="121"
-            text-anchor="end"
-            class="metadata">
-        UPDATED // 2024-06-19
-      </text>
-
-    </g>
-
-
-  <path d="M24 528H876"
+  <path d="M24 184H876"
         stroke="#38264e"/>
 
-  <text x="24" y="546" class="footer">
+  <text x="24" y="202" class="footer">
     GITHUB API // PUBLIC DATA SNAPSHOT
   </text>
 
-  <text x="876" y="546"
+  <text x="876" y="202"
         text-anchor="end" class="footer">
     OBSIDIAN // REPOSITORY ENGINE
   </text>

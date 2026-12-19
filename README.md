@@ -21,17 +21,27 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 02 // Technology Stack
+## 02 // Programming Languages
 
 <div align="center">
 
-<img src="./assets/technology.svg" width="100%" alt="Obsidian Technology Stack"/>
+<img src="./assets/technology.svg" width="100%" alt="Obsidian Programming Languages"/>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 03 // Current Focus
+## 03 // Engineering Toolchain
+
+<div align="center">
+
+<img src="./assets/toolchain.svg" width="100%" alt="Obsidian Engineering Toolchain"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## 04 // Current Focus
 
 <div align="center">
 
@@ -41,7 +51,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 04 // GitHub Analytics
+## 05 // GitHub Analytics
 
 <div align="center">
 
@@ -51,7 +61,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 05 // Contribution Matrix
+## 06 // Contribution Matrix
 
 <div align="center">
 
@@ -61,7 +71,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 06 // Engineering Principles
+## 07 // Engineering Principles
 
 <div align="center">
 
@@ -74,7 +84,7 @@
 <div align="center">
 
 
-## 07 // Repository Intelligence
+## 08 // Repository Intelligence
 
 <div align="center">
 
