@@ -1,0 +1,306 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="510" viewBox="0 0 900 510">
+
+  <title>Obsidian Current Focus</title>
+  <desc>Five current research and software development priorities.</desc>
+
+  <defs>
+
+    <linearGradient id="background" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b14"/>
+      <stop offset="100%" stop-color="#08070c"/>
+    </linearGradient>
+
+    <linearGradient id="signal"
+                    gradientUnits="userSpaceOnUse"
+                    x1="0" y1="0" x2="130" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <g id="module">
+      <rect width="852" height="72" rx="8"
+            fill="#15111f" stroke="#38264e"/>
+
+      <rect x="0" y="12" width="2" height="48"
+            rx="1" fill="#a855f7"/>
+
+      <path d="M56 14V58"
+            stroke="#38264e"/>
+
+      <path d="M670 14V58"
+            stroke="#38264e"/>
+
+      <circle cx="835" cy="12" r="2"
+              fill="#c084fc" filter="url(#glow)">
+        <animate attributeName="opacity"
+                 values="0.2;1;0.2"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g id="waveform">
+
+      <path d="M0 0H130 M0 12H130 M0 24H130"
+            stroke="#38264e"
+            stroke-width="0.5"/>
+
+      <path d="M0 12H18L24 4L32 20L40 8L48 12
+               H65L72 2L80 22L89 6L97 12H130"
+            fill="none"
+            stroke="url(#signal)"
+            stroke-width="1.5"
+            stroke-linejoin="round"/>
+
+      <circle r="2.5"
+              fill="#e9d5ff"
+              filter="url(#glow)">
+        <animateMotion
+          path="M0 12H18L24 4L32 20L40 8L48 12
+                H65L72 2L80 22L89 6L97 12H130"
+          dur="4s"
+          repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <style>
+      .heading {
+        font-family: monospace;
+        font-size: 15px;
+        letter-spacing: 3px;
+        fill: #c084fc;
+      }
+
+      .subtitle {
+        font-family: monospace;
+        font-size: 9px;
+        letter-spacing: 2px;
+        fill: #a1a1aa;
+      }
+
+      .name {
+        font-family: monospace;
+        font-size: 16px;
+        font-weight: bold;
+        fill: #e9d5ff;
+      }
+
+      .description {
+        font-family: monospace;
+        font-size: 12px;
+        fill: #a1a1aa;
+      }
+
+      .index {
+        font-family: monospace;
+        font-size: 18px;
+        fill: #7954a1;
+      }
+
+      .symbol {
+        fill: none;
+        stroke: #c084fc;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .footer {
+        font-family: monospace;
+        font-size: 9px;
+        fill: #a78bfa;
+      }
+    </style>
+
+  </defs>
+
+  <!-- Main panel -->
+
+  <rect x="1" y="1" width="898" height="508"
+        rx="12" fill="url(#background)"
+        stroke="#58358a"/>
+
+  <text x="24" y="30" class="heading">
+    A3eR7 // CURRENT FOCUS
+  </text>
+
+  <text x="24" y="48" class="subtitle">
+    OBSIDIAN ENGINE // DEVELOPMENT DIRECTIVES
+  </text>
+
+  <!-- MODULE 01: AI ENGINEERING -->
+
+  <g transform="translate(24 68)">
+    <use href="#module"/>
+
+    <text x="28" y="43"
+          text-anchor="middle" class="index">01</text>
+
+    <g class="symbol" transform="translate(74 19)">
+      <path d="M17 3Q7 -1 5 10Q-2 15 5 22
+               Q3 32 17 31V3Z"/>
+      <path d="M17 3Q27 -1 29 10Q36 15 29 22
+               Q31 32 17 31"/>
+      <path d="M5 10L11 14L17 10
+               M5 22L11 20L17 24
+               M29 10L23 14L17 10
+               M29 22L23 20L17 24"/>
+    </g>
+
+    <text x="128" y="29" class="name">
+      AI-ASSISTED ENGINEERING
+    </text>
+
+    <text x="128" y="50" class="description">
+      Intelligent software development
+    </text>
+
+    <use href="#waveform" x="694" y="24"/>
+  </g>
+
+  <!-- MODULE 02: DEFENSIVE SECURITY -->
+
+  <g transform="translate(24 150)">
+    <use href="#module"/>
+
+    <text x="28" y="43"
+          text-anchor="middle" class="index">02</text>
+
+    <g class="symbol" transform="translate(74 17)">
+      <path d="M17 0L33 6V19
+               Q33 29 17 38
+               Q1 29 1 19V6Z"/>
+      <path d="M9 18L15 24L26 12"/>
+    </g>
+
+    <text x="128" y="29" class="name">
+      DEFENSIVE SECURITY
+    </text>
+
+    <text x="128" y="50" class="description">
+      Security research frameworks and threat detection
+    </text>
+
+    <use href="#waveform" x="694" y="24"/>
+  </g>
+
+  <!-- MODULE 03: AUTOMATION -->
+
+  <g transform="translate(24 232)">
+    <use href="#module"/>
+
+    <text x="28" y="43"
+          text-anchor="middle" class="index">03</text>
+
+    <g class="symbol" transform="translate(74 19)">
+      <rect x="0" y="0" width="13" height="12" rx="2"/>
+      <rect x="21" y="22" width="13" height="12" rx="2"/>
+      <rect x="0" y="22" width="13" height="12" rx="2"/>
+      <path d="M6.5 12V22
+               M13 6H27V22
+               M13 28H21"/>
+    </g>
+
+    <text x="128" y="29" class="name">
+      INTELLIGENT AUTOMATION
+    </text>
+
+    <text x="128" y="50" class="description">
+      Engineering workflow optimization
+    </text>
+
+    <use href="#waveform" x="694" y="24"/>
+  </g>
+
+  <!-- MODULE 04: MULTI-AGENT SYSTEMS -->
+
+  <g transform="translate(24 314)">
+    <use href="#module"/>
+
+    <text x="28" y="43"
+          text-anchor="middle" class="index">04</text>
+
+    <g class="symbol" transform="translate(74 19)">
+      <path d="M17 6L5 27H29Z
+               M17 6V18
+               M5 27L17 18L29 27"/>
+
+      <circle cx="17" cy="6" r="5" fill="#15111f"/>
+      <circle cx="5" cy="27" r="5" fill="#15111f"/>
+      <circle cx="29" cy="27" r="5" fill="#15111f"/>
+      <circle cx="17" cy="18" r="4" fill="#15111f"/>
+    </g>
+
+    <text x="128" y="29" class="name">
+      MULTI-AGENT ARCHITECTURE
+    </text>
+
+    <text x="128" y="50" class="description">
+      Coordinated development systems
+    </text>
+
+    <use href="#waveform" x="694" y="24"/>
+  </g>
+
+  <!-- MODULE 05: SECURE SOFTWARE -->
+
+  <g transform="translate(24 396)">
+    <use href="#module"/>
+
+    <text x="28" y="43"
+          text-anchor="middle" class="index">05</text>
+
+    <g class="symbol" transform="translate(74 19)">
+      <rect x="0" y="0" width="34" height="34" rx="4"/>
+      <path d="M11 9L4 17L11 25
+               M23 9L30 17L23 25
+               M20 6L14 28"/>
+    </g>
+
+    <text x="128" y="29" class="name">
+      SECURE SOFTWARE
+    </text>
+
+    <text x="128" y="50" class="description">
+      Quality, reliability and maintainability
+    </text>
+
+    <use href="#waveform" x="694" y="24"/>
+  </g>
+
+  <!-- Footer -->
+
+  <rect x="24" y="482" width="852" height="1"
+        fill="#38264e"/>
+
+  <text x="24" y="498" class="footer">
+    RESEARCH &amp; DEVELOPMENT DIRECTIVES
+  </text>
+
+  <text x="856" y="498" class="footer"
+        text-anchor="end">
+    OBSIDIAN // 05 MODULES
+  </text>
+
+  <circle cx="875" cy="495" r="3"
+          fill="#a855f7" filter="url(#glow)">
+    <animate attributeName="opacity"
+             values="0.2;1;0.2"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </circle>
+
+</svg>

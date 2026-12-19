@@ -1,0 +1,79 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="315" viewBox="0 0 900 315">
+
+  <title>A3eR7 - Research Terminal</title>
+
+  <rect width="900" height="315" rx="12" fill="#08090e"/>
+
+  <rect x="1" y="1" width="898" height="313"
+        rx="12" stroke="#57348a" fill="none"/>
+
+  <path d="M1 42H899" stroke="#57348a"/>
+
+  <circle cx="23" cy="21" r="5" fill="#ff5f57"/>
+  <circle cx="41" cy="21" r="5" fill="#febc2e"/>
+  <circle cx="59" cy="21" r="5" fill="#28c840"/>
+
+  <text x="450" y="26"
+        text-anchor="middle"
+        fill="#a1a1aa"
+        font-size="13"
+        font-family="monospace">
+    A3eR7@research - zsh
+  </text>
+
+  <g font-family="monospace" font-size="17">
+
+    <g opacity="1">
+      <text x="25" y="77" fill="#c084fc">
+        A3eR7@research:~$ whoami
+      </text>
+
+      <text x="25" y="106" fill="#d4d4d8">
+        Cybersecurity | Software Engineering | Artificial Intelligence
+      </text>
+    </g>
+
+    <g opacity="1">
+      <animate attributeName="opacity"
+               from="0" to="1"
+               begin="1s" dur=".7s" fill="freeze"/>
+
+      <text x="25" y="145" fill="#c084fc">
+        A3eR7@research:~$ cat mission.txt
+      </text>
+
+      <text x="25" y="174" fill="#d4d4d8">
+        Building secure, intelligent and reliable systems.
+      </text>
+    </g>
+
+    <g opacity="1">
+      <animate attributeName="opacity"
+               from="0" to="1"
+               begin="2s" dur=".7s" fill="freeze"/>
+
+      <text x="25" y="213" fill="#c084fc">
+        A3eR7@research:~$ cat principles.txt
+      </text>
+
+      <text x="25" y="242" fill="#d4d4d8">
+        Ethics. Research. Innovation. Continuous learning.
+      </text>
+    </g>
+
+    <text x="25" y="286" fill="#c084fc">
+      A3eR7@research:~$
+    </text>
+
+    <rect x="222" y="272" width="10" height="18"
+          fill="#c084fc">
+      <animate attributeName="opacity"
+               values="1;0;1"
+               dur="1.2s"
+               repeatCount="indefinite"/>
+    </rect>
+
+  </g>
+</svg>

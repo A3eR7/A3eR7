@@ -1,0 +1,80 @@
+
+name: Obsidian Profile Engine
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: obsidian-profile
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Setup Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+
+      - name: Validate Python scripts
+        run: python -m compileall -q scripts
+
+      - name: Generate analytics
+        run: python scripts/generate_stats.py
+
+      - name: Generate repository intelligence
+        run: python scripts/generate_repositories.py
+
+      - name: Generate public contribution matrix
+        run: python scripts/generate_snake.py
+
+      - name: Validate all SVG assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          files = sorted(Path("assets").glob("*.svg"))
+
+          if not files:
+              raise RuntimeError("No SVG assets found")
+
+          for path in files:
+              ET.parse(path)
+              print(f"[VALID] {path.name}")
+
+          print(f"[SUCCESS] {len(files)} SVG assets validated")
+          PY
+
+      - name: Commit updated profile assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/analytics.svg
+          git add assets/repositories.svg
+          git add assets/snake.svg
+
+          git diff --cached --check
+
+          if git diff --cached --quiet; then
+            echo "No changes detected."
+          else
+            git commit -m "chore(profile): refresh Obsidian assets"
+            git push
+          fi

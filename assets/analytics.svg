@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="900" height="240" viewBox="0 0 900 240">
+
+        <defs>
+            <linearGradient id="metal">
+                <stop offset="0%" stop-color="#f4f4f5"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+        </defs>
+
+        <rect x="1" y="1" width="898" height="238"
+              rx="12" fill="#09090e" stroke="#63349b"/>
+
+        <g font-family="monospace">
+            <text x="24" y="32" fill="#c084fc"
+                  font-size="16" letter-spacing="3">
+                A3eR7 // GITHUB ANALYTICS
+            </text>
+
+            <text x="24" y="53" fill="#a1a1aa"
+                  font-size="10" letter-spacing="2">
+                OBSIDIAN ENGINE // PUBLIC METRICS
+            </text>
+
+
+        <rect x="24" y="78" width="204" height="100"
+              rx="8" fill="#14101e" stroke="#38234f"/>
+
+        <text x="40" y="103"
+              fill="#a78bfa" font-size="12">
+            REPOSITORIES
+        </text>
+
+        <text x="40" y="150"
+              fill="url(#metal)" font-size="36"
+              font-weight="bold">
+            4
+        </text>
+
+        <rect x="240" y="78" width="204" height="100"
+              rx="8" fill="#14101e" stroke="#38234f"/>
+
+        <text x="256" y="103"
+              fill="#a78bfa" font-size="12">
+            STARS
+        </text>
+
+        <text x="256" y="150"
+              fill="url(#metal)" font-size="36"
+              font-weight="bold">
+            3
+        </text>
+
+        <rect x="456" y="78" width="204" height="100"
+              rx="8" fill="#14101e" stroke="#38234f"/>
+
+        <text x="472" y="103"
+              fill="#a78bfa" font-size="12">
+            FOLLOWERS
+        </text>
+
+        <text x="472" y="150"
+              fill="url(#metal)" font-size="36"
+              font-weight="bold">
+            11
+        </text>
+
+        <rect x="672" y="78" width="204" height="100"
+              rx="8" fill="#14101e" stroke="#38234f"/>
+
+        <text x="688" y="103"
+              fill="#a78bfa" font-size="12">
+            FORKS
+        </text>
+
+        <text x="688" y="150"
+              fill="url(#metal)" font-size="36"
+              font-weight="bold">
+            0
+        </text>
+
+
+            <path d="M24 198H876" stroke="#38234f"/>
+
+            <text x="24" y="220"
+                  fill="#a78bfa" font-size="10">
+                DATA SOURCE: GITHUB API
+            </text>
+
+            <circle cx="866" cy="216" r="4" fill="#c084fc">
+                <animate attributeName="opacity"
+                         values="1;0.2;1"
+                         dur="3s"
+                         repeatCount="indefinite"/>
+            </circle>
+        </g>
+    </svg>

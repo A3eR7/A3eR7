@@ -1,0 +1,85 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none"
+        stroke="#8b5cf6" stroke-width=".5" opacity=".18"/>
+    </pattern>
+
+    <linearGradient id="scan">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="frame">
+      <rect width="900" height="260" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="260" fill="#08090e"/>
+    <rect width="900" height="260" fill="url(#grid)"/>
+
+    <rect x="12" y="12" width="876" height="236"
+      rx="8" fill="none" stroke="#7c3aed" opacity=".6"/>
+
+    <g fill="none" stroke="#a855f7" opacity=".35">
+      <path d="M12 45H80L108 17H168"/>
+      <path d="M12 72H89L117 44H177"/>
+      <path d="M12 99H98L126 71H186"/>
+      <path d="M12 126H107L135 98H195"/>
+      <path d="M12 153H116L144 125H204"/>
+      <path d="M12 180H125L153 152H213"/>
+      <path d="M12 207H134L162 179H222"/>
+      <path d="M888 45H820L792 17H732"/>
+      <path d="M888 72H811L783 44H723"/>
+      <path d="M888 99H802L774 71H714"/>
+      <path d="M888 126H793L765 98H705"/>
+      <path d="M888 153H784L756 125H696"/>
+      <path d="M888 180H775L747 152H687"/>
+      <path d="M888 207H766L738 179H678"/>
+    </g>
+
+    <rect x="-180" y="0" width="180" height="260"
+      fill="url(#scan)">
+      <animate attributeName="x"
+        from="-180" to="900"
+        dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <g text-anchor="middle" font-family="monospace">
+      <text x="450" y="48" fill="#a78bfa"
+        font-size="12" letter-spacing="5">
+        RESEARCH &amp; ENGINEERING
+      </text>
+
+      <text x="450" y="145" fill="url(#metal)"
+        font-size="94" font-weight="bold">A3eR7</text>
+
+      <text x="450" y="183" fill="#d8b4fe"
+        font-size="13" letter-spacing="3">
+        CYBERSECURITY // SOFTWARE // AI
+      </text>
+
+      <path d="M250 205H650" stroke="#9333ea"/>
+
+      <text x="450" y="228" fill="#a1a1aa"
+        font-size="11" letter-spacing="2">
+        EXPLORE. UNDERSTAND. ENGINEER. SECURE.
+      </text>
+    </g>
+
+    <circle cx="30" cy="30" r="3" fill="#c084fc">
+      <animate attributeName="opacity"
+        values="1;.2;1" dur="3s"
+        repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

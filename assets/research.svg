@@ -1,0 +1,267 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="420" viewBox="0 0 900 420">
+
+  <title>Obsidian Research and Development</title>
+  <desc>Four research domains of the A3eR7 engineering environment.</desc>
+
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b14"/>
+      <stop offset="100%" stop-color="#08070c"/>
+    </linearGradient>
+
+    <linearGradient id="energy">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d8b4fe"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <g id="module">
+      <rect width="418" height="140" rx="8"
+            fill="#15111f" stroke="#38264e"/>
+
+      <rect x="16" y="122" width="386" height="2"
+            rx="1" fill="#30203f"/>
+
+      <rect x="16" y="122" width="90" height="2"
+            fill="url(#energy)">
+        <animate attributeName="x"
+                 values="16;312;16"
+                 dur="8s"
+                 repeatCount="indefinite"/>
+      </rect>
+
+      <circle cx="400" cy="17" r="3"
+              fill="#c084fc" filter="url(#glow)">
+        <animate attributeName="opacity"
+                 values="0.2;1;0.2"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <path d="M0 24V8Q0 0 8 0H24"
+            fill="none" stroke="#a855f7"
+            stroke-width="2"/>
+
+      <path d="M394 140H410Q418 140 418 132V116"
+            fill="none" stroke="#a855f7"
+            stroke-width="2"/>
+    </g>
+
+    <style>
+      .heading {
+        font-family: monospace;
+        font-size: 15px;
+        letter-spacing: 3px;
+        fill: #c084fc;
+      }
+
+      .subtitle {
+        font-family: monospace;
+        font-size: 9px;
+        letter-spacing: 2px;
+        fill: #a1a1aa;
+      }
+
+      .name {
+        font-family: monospace;
+        font-size: 17px;
+        font-weight: bold;
+        fill: #e9d5ff;
+      }
+
+      .description {
+        font-family: monospace;
+        font-size: 12px;
+        fill: #a1a1aa;
+      }
+
+      .index {
+        font-family: monospace;
+        font-size: 10px;
+        letter-spacing: 1px;
+        fill: #a78bfa;
+      }
+
+      .symbol {
+        fill: none;
+        stroke: #c084fc;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .footer {
+        font-family: monospace;
+        font-size: 9px;
+        fill: #a78bfa;
+      }
+    </style>
+  </defs>
+
+  <!-- Main panel -->
+
+  <rect x="1" y="1" width="898" height="418"
+        rx="12" fill="url(#background)"
+        stroke="#58358a"/>
+
+  <text x="24" y="30" class="heading">
+    A3eR7 // RESEARCH &amp; DEVELOPMENT
+  </text>
+
+  <text x="24" y="48" class="subtitle">
+    OBSIDIAN ENGINE // RESEARCH DOMAINS
+  </text>
+
+  <!-- MODULE 01: CYBERSECURITY -->
+
+  <g transform="translate(24 68)">
+    <use href="#module"/>
+
+    <text x="382" y="21" text-anchor="end"
+          class="index">MODULE 01</text>
+
+    <g class="symbol" transform="translate(20 20)">
+      <path d="M20 0L38 7V22Q38 35 20 44Q2 35 2 22V7Z"/>
+      <path d="M11 21L18 28L30 15"/>
+    </g>
+
+    <text x="78" y="47" class="name">
+      CYBERSECURITY
+    </text>
+
+    <text x="20" y="83" class="description">
+      Ethical security research
+    </text>
+
+    <text x="20" y="103" class="description">
+      Authorized security assessments
+    </text>
+  </g>
+
+  <!-- MODULE 02: NETWORK SECURITY -->
+
+  <g transform="translate(458 68)">
+    <use href="#module"/>
+
+    <text x="382" y="21" text-anchor="end"
+          class="index">MODULE 02</text>
+
+    <g class="symbol" transform="translate(20 20)">
+      <path d="M20 6V21M6 36L20 21L34 36"/>
+      <path d="M6 36H34"/>
+      <circle cx="20" cy="6" r="5" fill="#15111f"/>
+      <circle cx="20" cy="21" r="5" fill="#15111f"/>
+      <circle cx="6" cy="36" r="5" fill="#15111f"/>
+      <circle cx="34" cy="36" r="5" fill="#15111f"/>
+    </g>
+
+    <text x="78" y="47" class="name">
+      NETWORK SECURITY
+    </text>
+
+    <text x="20" y="83" class="description">
+      Network protocol analysis
+    </text>
+
+    <text x="20" y="103" class="description">
+      Threat detection and monitoring
+    </text>
+  </g>
+
+  <!-- MODULE 03: SOFTWARE ENGINEERING -->
+
+  <g transform="translate(24 224)">
+    <use href="#module"/>
+
+    <text x="382" y="21" text-anchor="end"
+          class="index">MODULE 03</text>
+
+    <g class="symbol" transform="translate(20 20)">
+      <rect x="0" y="2" width="42" height="38" rx="5"/>
+      <path d="M13 13L5 21L13 29"/>
+      <path d="M29 13L37 21L29 29"/>
+      <path d="M24 10L18 32"/>
+    </g>
+
+    <text x="78" y="47" class="name">
+      SOFTWARE ENGINEERING
+    </text>
+
+    <text x="20" y="83" class="description">
+      Architecture and intelligent automation
+    </text>
+
+    <text x="20" y="103" class="description">
+      Secure and maintainable development
+    </text>
+  </g>
+
+  <!-- MODULE 04: ARTIFICIAL INTELLIGENCE -->
+
+  <g transform="translate(458 224)">
+    <use href="#module"/>
+
+    <text x="382" y="21" text-anchor="end"
+          class="index">MODULE 04</text>
+
+    <g class="symbol" transform="translate(20 20)">
+      <path d="M5 5L21 12L37 5M5 37L21 30L37 37"/>
+      <path d="M5 5V37M37 5V37M21 12V30"/>
+      <path d="M5 5L21 30L37 5"/>
+      <path d="M5 37L21 12L37 37"/>
+
+      <circle cx="5" cy="5" r="3" fill="#15111f"/>
+      <circle cx="37" cy="5" r="3" fill="#15111f"/>
+      <circle cx="21" cy="12" r="3" fill="#15111f"/>
+      <circle cx="21" cy="30" r="3" fill="#15111f"/>
+      <circle cx="5" cy="37" r="3" fill="#15111f"/>
+      <circle cx="37" cy="37" r="3" fill="#15111f"/>
+    </g>
+
+    <text x="78" y="47" class="name">
+      ARTIFICIAL INTELLIGENCE
+    </text>
+
+    <text x="20" y="83" class="description">
+      AI-assisted software engineering
+    </text>
+
+    <text x="20" y="103" class="description">
+      Multi-agent development systems
+    </text>
+  </g>
+
+  <!-- Footer -->
+
+  <rect x="24" y="382" width="852" height="1"
+        fill="#38264e"/>
+
+  <text x="24" y="403" class="footer">
+    RESEARCH // INNOVATION // ENGINEERING
+  </text>
+
+  <text x="856" y="403" class="footer"
+        text-anchor="end">
+    OBSIDIAN // 04 MODULES
+  </text>
+
+  <circle cx="875" cy="400" r="3"
+          fill="#a855f7" filter="url(#glow)">
+    <animate attributeName="opacity"
+             values="0.2;1;0.2"
+             dur="2s"
+             repeatCount="indefinite"/>
+  </circle>
+
+</svg>

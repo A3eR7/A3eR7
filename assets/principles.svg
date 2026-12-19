@@ -1,0 +1,359 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="460" viewBox="0 0 900 460">
+
+  <title>Obsidian Engineering Principles</title>
+  <desc>Five core principles of research and software engineering.</desc>
+
+  <defs>
+
+    <linearGradient id="background" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0b14"/>
+      <stop offset="100%" stop-color="#08070c"/>
+    </linearGradient>
+
+    <linearGradient id="energy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58358a"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#58358a"/>
+    </linearGradient>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="30" height="30"
+             patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30"
+            fill="none"
+            stroke="#21182e"
+            stroke-width="0.5"/>
+    </pattern>
+
+    <g id="directive">
+
+      <rect width="780" height="58" rx="6"
+            fill="#15111f" stroke="#38264e"/>
+
+      <rect x="0" y="10" width="2" height="38"
+            rx="1" fill="#a855f7"/>
+
+      <path d="M54 10V48 M706 10V48"
+            stroke="#38264e"/>
+
+      <circle cx="744" cy="29" r="11"
+              fill="none" stroke="#7954a1"/>
+
+      <path d="M739 29L743 33L750 25"
+            fill="none"
+            stroke="#c084fc"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+
+      <circle cx="769" cy="10" r="2"
+              fill="#c084fc"
+              filter="url(#glow)">
+        <animate attributeName="opacity"
+                 values="0.2;1;0.2"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <g id="connection">
+      <path d="M0 0H36"
+            stroke="#7954a1"
+            stroke-width="1.5"/>
+
+      <circle r="2.5"
+              fill="#e9d5ff"
+              filter="url(#glow)">
+        <animateMotion path="M0 0H36"
+                       dur="2s"
+                       repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <style>
+      .heading {
+        font-family: monospace;
+        font-size: 15px;
+        letter-spacing: 3px;
+        fill: #c084fc;
+      }
+
+      .subtitle {
+        font-family: monospace;
+        font-size: 9px;
+        letter-spacing: 2px;
+        fill: #a1a1aa;
+      }
+
+      .index {
+        font-family: monospace;
+        font-size: 18px;
+        fill: #7954a1;
+      }
+
+      .name {
+        font-family: monospace;
+        font-size: 15px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        fill: #e9d5ff;
+      }
+
+      .description {
+        font-family: monospace;
+        font-size: 12px;
+        fill: #a1a1aa;
+      }
+
+      .symbol {
+        fill: none;
+        stroke: #c084fc;
+        stroke-width: 1.7;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .manifesto {
+        font-family: monospace;
+        font-size: 14px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        fill: #c084fc;
+      }
+
+      .footer {
+        font-family: monospace;
+        font-size: 9px;
+        letter-spacing: 1px;
+        fill: #7954a1;
+      }
+    </style>
+
+  </defs>
+
+  <!-- MAIN PANEL -->
+
+  <rect x="1" y="1" width="898" height="458"
+        rx="12"
+        fill="url(#background)"
+        stroke="#58358a"/>
+
+  <rect x="12" y="12" width="876" height="436"
+        rx="8"
+        fill="url(#grid)"
+        opacity="0.45"/>
+
+  <text x="24" y="30" class="heading">
+    A3eR7 // ENGINEERING PRINCIPLES
+  </text>
+
+  <text x="24" y="48" class="subtitle">
+    OBSIDIAN PROTOCOL // CORE DIRECTIVES
+  </text>
+
+  <path d="M24 59H876"
+        stroke="#38264e"/>
+
+  <!-- CENTRAL CIRCUIT -->
+
+  <path d="M36 101V365"
+        stroke="url(#energy)"
+        stroke-width="2"/>
+
+  <circle r="3"
+          fill="#e9d5ff"
+          filter="url(#glow)">
+    <animateMotion
+      path="M36 101V365V101"
+      dur="6s"
+      repeatCount="indefinite"/>
+  </circle>
+
+  <use href="#connection" x="36" y="101"/>
+  <use href="#connection" x="36" y="167"/>
+  <use href="#connection" x="36" y="233"/>
+  <use href="#connection" x="36" y="299"/>
+  <use href="#connection" x="36" y="365"/>
+
+  <!-- DIRECTIVE 01: ETHICS -->
+
+  <g transform="translate(72 72)">
+
+    <use href="#directive"/>
+
+    <text x="27" y="35"
+          text-anchor="middle"
+          class="index">01</text>
+
+    <g class="symbol" transform="translate(72 12)">
+      <path d="M17 0V30 M8 32H26 M2 7H32"/>
+      <path d="M7 7L0 22H14Z"/>
+      <path d="M27 7L20 22H34Z"/>
+      <circle cx="17" cy="7" r="2"
+              fill="#15111f"/>
+    </g>
+
+    <text x="126" y="23" class="name">
+      ETHICS
+    </text>
+
+    <text x="126" y="43" class="description">
+      Ethics before execution.
+    </text>
+
+  </g>
+
+  <!-- DIRECTIVE 02: KNOWLEDGE -->
+
+  <g transform="translate(72 138)">
+
+    <use href="#directive"/>
+
+    <text x="27" y="35"
+          text-anchor="middle"
+          class="index">02</text>
+
+    <g class="symbol" transform="translate(72 12)">
+      <path d="M17 6Q8 0 0 4V28Q9 24 17 30Z"/>
+      <path d="M17 6Q26 0 34 4V28Q25 24 17 30Z"/>
+      <path d="M5 11L12 13 M5 17L12 19
+               M22 13L29 11 M22 19L29 17"/>
+    </g>
+
+    <text x="126" y="23" class="name">
+      KNOWLEDGE
+    </text>
+
+    <text x="126" y="43" class="description">
+      Understand before implementing.
+    </text>
+
+  </g>
+
+  <!-- DIRECTIVE 03: SECURITY -->
+
+  <g transform="translate(72 204)">
+
+    <use href="#directive"/>
+
+    <text x="27" y="35"
+          text-anchor="middle"
+          class="index">03</text>
+
+    <g class="symbol" transform="translate(72 11)">
+      <path d="M17 0L32 6V17
+               Q32 27 17 36
+               Q2 27 2 17V6Z"/>
+      <rect x="11" y="14"
+            width="12" height="10" rx="2"/>
+      <path d="M13 14V10
+               Q17 4 21 10V14"/>
+      <path d="M17 18V21"/>
+    </g>
+
+    <text x="126" y="23" class="name">
+      SECURITY
+    </text>
+
+    <text x="126" y="43" class="description">
+      Security by design.
+    </text>
+
+  </g>
+
+  <!-- DIRECTIVE 04: QUALITY -->
+
+  <g transform="translate(72 270)">
+
+    <use href="#directive"/>
+
+    <text x="27" y="35"
+          text-anchor="middle"
+          class="index">04</text>
+
+    <g class="symbol" transform="translate(72 12)">
+      <path d="M17 0L34 9L17 18L0 9Z"/>
+      <path d="M0 17L17 26L34 17"/>
+      <path d="M0 25L17 34L34 25"/>
+    </g>
+
+    <text x="126" y="23" class="name">
+      QUALITY
+    </text>
+
+    <text x="126" y="43" class="description">
+      Quality over complexity.
+    </text>
+
+  </g>
+
+  <!-- DIRECTIVE 05: EVOLUTION -->
+
+  <g transform="translate(72 336)">
+
+    <use href="#directive"/>
+
+    <text x="27" y="35"
+          text-anchor="middle"
+          class="index">05</text>
+
+    <g class="symbol" transform="translate(72 12)">
+      <path d="M17 17
+               C10 4 0 5 0 17
+               C0 29 10 30 17 17
+               C24 4 34 5 34 17
+               C34 29 24 30 17 17Z"/>
+      <circle cx="17" cy="17" r="2"
+              fill="#c084fc"
+              filter="url(#glow)"/>
+    </g>
+
+    <text x="126" y="23" class="name">
+      EVOLUTION
+    </text>
+
+    <text x="126" y="43" class="description">
+      Continuous learning.
+    </text>
+
+  </g>
+
+  <!-- CIRCUIT NODES -->
+
+  <g fill="#c084fc" filter="url(#glow)">
+    <circle cx="36" cy="101" r="3"/>
+    <circle cx="36" cy="167" r="3"/>
+    <circle cx="36" cy="233" r="3"/>
+    <circle cx="36" cy="299" r="3"/>
+    <circle cx="36" cy="365" r="3"/>
+  </g>
+
+  <!-- MANIFESTO -->
+
+  <path d="M24 407H876"
+        stroke="#38264e"/>
+
+  <text x="450" y="429"
+        text-anchor="middle"
+        class="manifesto">
+    EXPLORE. UNDERSTAND. ENGINEER. SECURE.
+  </text>
+
+  <text x="450" y="446"
+        text-anchor="middle"
+        class="footer">
+    OBSIDIAN // ENGINEERING MANIFESTO
+  </text>
+
+</svg>

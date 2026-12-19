@@ -1,0 +1,71 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="40" viewBox="0 0 900 40">
+
+  <defs>
+    <linearGradient id="lineGradient"
+                    gradientUnits="userSpaceOnUse"
+                    x1="10" y1="20"
+                    x2="890" y2="20">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7c3aed" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#7c3aed" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Energy line -->
+  <rect x="10" y="19.5" width="880" height="1"
+        fill="url(#lineGradient)"/>
+
+  <!-- Central core -->
+  <g filter="url(#glow)">
+    <path d="M450 10 L460 20 L450 30 L440 20 Z"
+          fill="none" stroke="#a855f7" opacity="0.4"/>
+
+    <path d="M450 14 L456 20 L450 26 L444 20 Z"
+          fill="#d8b4fe">
+      <animate attributeName="opacity"
+               values="0.5;1;0.5"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Left energy pulse -->
+  <circle cy="20" r="2.5"
+          fill="#e9d5ff" filter="url(#glow)">
+    <animate attributeName="cx"
+             values="10;450;10"
+             dur="6s"
+             repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values="0;1;0"
+             dur="6s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Right energy pulse -->
+  <circle cy="20" r="2.5"
+          fill="#e9d5ff" filter="url(#glow)">
+    <animate attributeName="cx"
+             values="890;450;890"
+             dur="6s"
+             repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values="0;1;0"
+             dur="6s"
+             repeatCount="indefinite"/>
+  </circle>
+
+</svg>
