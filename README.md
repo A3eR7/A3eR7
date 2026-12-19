@@ -1,2 +1,2 @@
-# -arp4hack-sec
+# arp4hack-sec
 Personal GitHub Profile
