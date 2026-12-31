@@ -1,20 +1,19 @@
-
 """Obsidian Repository Intelligence Engine.
 
 Generate an SVG dashboard using public GitHub repository metadata.
 """
 
-import json
-import os
 import textwrap
-import urllib.request
-
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-
-USERNAME = "A3eR7"
+if __package__:
+    from .github_api import USERNAME, fetch_repositories
+    from .svg_assets import write_svg
+else:
+    from github_api import USERNAME, fetch_repositories
+    from svg_assets import write_svg
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "assets" / "repositories.svg"
@@ -39,56 +38,6 @@ LANGUAGE_COLORS = {
     "C++": "#f34b7d",
     "C#": "#178600",
 }
-
-
-def github_request(url):
-    """Retrieve JSON from the GitHub REST API."""
-
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "Obsidian-Repository-Engine",
-        "X-GitHub-Api-Version": "2022-11-28",
-    }
-
-    token = os.environ.get("GITHUB_TOKEN")
-
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-
-    request = urllib.request.Request(
-        url,
-        headers=headers,
-    )
-
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)
-
-
-def fetch_repositories():
-    """Retrieve public repositories with pagination."""
-
-    repositories = []
-    page = 1
-
-    while True:
-        url = (
-            f"https://api.github.com/users/{USERNAME}/repos"
-            f"?type=owner&per_page=100&page={page}"
-        )
-
-        batch = github_request(url)
-
-        if not isinstance(batch, list):
-            raise ValueError("Unexpected GitHub API response")
-
-        repositories.extend(batch)
-
-        if len(batch) < 100:
-            break
-
-        page += 1
-
-    return repositories
 
 
 def filter_repositories(repositories):
@@ -448,13 +397,12 @@ def render_svg(repositories):
 """
 
 
-def main():
-    """Fetch metadata and generate the SVG asset."""
+def generate(repositories):
+    """Generate the SVG asset from public metadata."""
 
     print("[OBSIDIAN] Repository Intelligence Engine")
     print(f"[INFO] GitHub account: {USERNAME}")
 
-    repositories = fetch_repositories()
     repositories = filter_repositories(repositories)
 
     print(f"[INFO] Public repositories: {len(repositories)}")
@@ -467,22 +415,7 @@ def main():
             f"Forks: {repo.get('forks_count', 0)}"
         )
 
-    svg = render_svg(repositories)
-
-    svg = "\n".join(
-        line.rstrip()
-        for line in svg.splitlines()
-    )
-
-    OUTPUT.parent.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    OUTPUT.write_text(
-        svg + "\n",
-        encoding="utf-8",
-    )
+    write_svg(OUTPUT, render_svg(repositories))
 
     print(f"[SUCCESS] Generated: {OUTPUT}")
 
@@ -490,6 +423,10 @@ def main():
         "[INFO] Completed:",
         datetime.now(timezone.utc).isoformat(),
     )
+
+
+def main():
+    generate(fetch_repositories())
 
 
 if __name__ == "__main__":

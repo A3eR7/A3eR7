@@ -1,56 +1,15 @@
-
-import json
-import os
 from pathlib import Path
-from urllib.request import Request, urlopen
 from xml.sax.saxutils import escape
 
-USERNAME = "A3eR7"
-TOKEN = os.getenv("GITHUB_TOKEN")
+if __package__:
+    from .github_api import fetch_profile, fetch_repositories
+    from .svg_assets import write_svg
+else:
+    from github_api import fetch_profile, fetch_repositories
+    from svg_assets import write_svg
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "analytics.svg"
-
-
-def github_api(endpoint):
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "Obsidian-Analytics"
-    }
-
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
-
-    request = Request(
-        f"https://api.github.com/{endpoint}",
-        headers=headers
-    )
-
-    with urlopen(request, timeout=30) as response:
-        return json.load(response)
-
-
-def get_repositories():
-    repositories = []
-    page = 1
-
-    while True:
-        batch = github_api(
-            f"users/{USERNAME}/repos?per_page=100&page={page}"
-        )
-
-        repositories.extend(
-            repo for repo in batch
-            if repo.get("private") is False
-            and repo.get("visibility") == "public"
-        )
-
-        if len(batch) < 100:
-            break
-
-        page += 1
-
-    return repositories
 
 
 def render_svg(metrics):
@@ -118,10 +77,7 @@ def render_svg(metrics):
     </svg>"""
 
 
-def main():
-    profile = github_api(f"users/{USERNAME}")
-    repositories = get_repositories()
-
+def generate(profile, repositories):
     metrics = [
         ("REPOSITORIES", profile["public_repos"]),
         ("STARS", sum(r["stargazers_count"] for r in repositories)),
@@ -129,15 +85,16 @@ def main():
         ("FORKS", sum(r["forks_count"] for r in repositories))
     ]
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    svg = render_svg(metrics)
-    svg = "\n".join(line.rstrip() for line in svg.splitlines())
-    OUTPUT.write_text(svg + "\n", encoding="utf-8")
+    write_svg(OUTPUT, render_svg(metrics))
 
     print(f"[OK] Generated: {OUTPUT.name}")
 
     for label, value in metrics:
         print(f"  {label}: {value}")
+
+
+def main():
+    generate(fetch_profile(), fetch_repositories())
 
 
 if __name__ == "__main__":
